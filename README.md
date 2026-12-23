@@ -62,8 +62,6 @@ Agents may generate the trajectory autoregressively, using their own predicted f
 
 **Phase 1 supports method development and validation; it does not determine shortlisting, final rankings, or awards. Final rankings and awards are determined entirely by the Phase 2 test Score.** Scores from the two phases are not combined. Phase 1 remains open for validation submissions during Phase 2.
 
-[Download Phase 2 Test Dataset](https://drive.google.com/drive/folders/1QWGsRBB8KlS_v9Jf0S51C3SpKltL_ZPL?usp=sharing).
-
 ### 🗓️ Timeline
 
 | Event | Date |
